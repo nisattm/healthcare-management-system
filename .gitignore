@@ -1,0 +1,53 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Upload directories (if contains user data)
+uploads/private/
+
+# Cache
+cache/
+*.cache
+
+# Compiled files
+*.o
+*.class
+*.pyc
+
+# Sensitive configuration (if not using example files)
+# includes/db.php  # Uncomment if you have a separate config for production
+
+# Vendor directories (if using composer)
+vendor/
+
+# Node modules (if using npm)
+node_modules/
